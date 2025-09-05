@@ -1,0 +1,22 @@
+Mongoose is a JavaScript library (or ODM – Object Data Modeling tool) that helps you work with MongoDB in Node.js applications.
+
+Think of it as a bridge between your code and the MongoDB database that:
+
+Makes writing database queries easier.
+
+Adds structure and validation to your data.
+
+Helps you define models, schemas, and relationships — like using SQL-like logic in a NoSQL database.
+
+🏗️ Why Do We Use Mongoose?
+MongoDB is schema-less by default, which means documents can have any structure.
+
+But in real apps, we want consistency, like:
+
+Every user should have name, email, and password.
+
+Emails should be unique.
+
+Passwords should never be empty.
+
+Mongoose helps enforce this by letting you define a "schema" (structure) for each document.

@@ -1,0 +1,33 @@
+📒 HTTP Methods - Summary Notes
+
+CRUD METHODS 
+API IMPLEMENTING THESE CRUD METHODS ARE CALLED REST APIS  
+
+
+✅ 1. GET – Retrieve Data
+Purpose: Fetch or read data from the server.
+
+Analogy: Like reading a page from your notebook.
+
+Example: GET /notes → Get all notes.
+
+✅ 2. POST – Create Data 
+Purpose: Send data to the server to create a new resource.
+
+Analogy: Like adding a new page to your notebook.
+
+Example: POST /notes → Add a new note.
+
+✅ 3. PUT – Update Data (Full)
+Purpose: Update an existing resource by replacing it entirely.
+
+Analogy: Like rewriting a full page in your notebook.
+
+Example: PUT /notes/1 → Replace note with ID 1.
+
+✅ 4. DELETE – Remove Data
+Purpose: Delete a specific resource from the server.
+
+Analogy: Like tearing out a page from your notebook.
+
+Example: DELETE /notes/1 → Delete note with ID 1.

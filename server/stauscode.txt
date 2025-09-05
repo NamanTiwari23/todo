@@ -1,0 +1,12 @@
+common staus codes 
+
+Code	Use it for...
+200	Everything went fine
+201	Something new was created
+204	Deleted or updated, no content
+400	Missing/invalid user input
+401	User not logged in
+403	User logged in but not authorized
+404	Route or item not found
+409	Conflict (e.g., duplicate)
+500	Server crash or bug

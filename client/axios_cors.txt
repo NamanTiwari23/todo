@@ -1,0 +1,66 @@
+React Notes: Axios & CORS
+✅ 1. What is axios?
+A promise-based HTTP client for JavaScript.
+
+Used to make API requests from frontend to backend.
+
+🔹 Features:
+Works with both browser and Node.js.
+
+Supports GET, POST, PUT, DELETE etc.
+
+Easy error handling with try/catch.
+
+Returns Promise objects.
+
+🔹 Example:
+axios.post("http://localhost:8000/api/v1/user/login", {
+  email: "test@example.com",
+  password: "123456"
+});
+✅ 2. What is withCredentials: true?
+Tells the browser to include cookies and credentials with the request.
+
+Used for authenticated sessions or secure login.
+
+🔹 Usage in axios:
+
+axios.post(url, data, {
+  withCredentials: true
+});
+
+
+
+🚫 3. What is a CORS Error?
+CORS = Cross-Origin Resource Sharing
+
+A browser security feature that restricts HTTP requests from different origins (domain + port).
+
+Happens when frontend and backend run on different ports.
+
+🔹 Example:
+Frontend: http://localhost:5173
+
+Backend: http://localhost:8000
+
+❌ Different ports = different origins = CORS error
+
+🔹 Typical CORS Error Message:
+csharp
+Copy
+Edit
+Access to fetch at 'http://localhost:8000/...' from origin 'http://localhost:5173' has been blocked by CORS policy...
+🛠️ 4. How to Fix CORS Error (in Express backend)
+✅ Step-by-step:
+Install cors package:
+
+
+npm install cors
+Use it in your Express app:
+
+const cors = require('cors');
+
+app.use(cors({
+  origin: 'http://localhost:5173', // Allow your frontend
+  credentials: true               // Allow cookies
+}));
